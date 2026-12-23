@@ -1,0 +1,47 @@
+__default__:
+    queue: "normal"
+    project: "metamap"
+    mem: 5
+    nCPU: 1
+
+map2ref:
+    queue: "normal"
+    project: "map2ref"
+    mem: 120000
+    nCPU: 24
+    log: "{OUTPUT_DIR}/mapping/{wildcards.sample}/logs/{rule}"
+
+assembly:
+    queue: "normal"
+    project: "MetaSpades"
+    mem: 120000
+    nCPU: 24
+    log: "{OUTPUT_DIR}/assembly/{wildcards.sample}/logs/{rule}"
+
+cat_classification_ncbi:
+    queue: "normal"
+    project: "cat_package_ncbi"
+    mem: 70000
+    nCPU: 16
+    log: "{OUTPUT_DIR}/cat/cat_ncbi/{wildcards.sample}/logs/{rule}"
+
+cat_classification_gtdb:
+    queue: "normal"
+    project: "cat_package_gtdb"
+    mem: 70000
+    nCPU: 16
+    log: "{OUTPUT_DIR}/cat/cat_gtdb/{wildcards.sample}/logs/{rule}"
+
+get_names_ncbi:
+    queue: "normal"
+    project: "cat_names_ncbi"
+    mem: 5000
+    nCPU: 1
+    log: "{OUTPUT_DIR}/cat/cat_ncbi/{wildcards.sample}/logs/{rule}"
+
+get_names_gtdb:
+    queue: "normal"
+    project: "cat_names_gtdb"
+    mem: 5000
+    nCPU: 1
+    log: "{OUTPUT_DIR}/cat/cat_gtdb/{wildcards.sample}/logs/{rule}"

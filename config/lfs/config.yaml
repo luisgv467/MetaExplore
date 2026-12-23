@@ -1,0 +1,3 @@
+#cluster: "bsub.py --threads {cluster.nCPU} --queue {cluster.queue} {cluster.mem} {cluster.log}"
+cluster: "bsub -J {cluster.log} -o {cluster.log}.out -e {cluster.log}.err -n {cluster.nCPU} -R 'span[hosts=1] select[mem>{cluster.mem}] rusage[mem={cluster.mem}]' -M{cluster.mem}"
+cluster-config: "config/lfs_cluster.json"

@@ -1,0 +1,11 @@
+input:
+    "/lustre/scratch125/pam/projects/lg21g/Programs/snakemake/MetaExplore/metagenome_paths_complete.txt" # two-column file pointing to _1.fastq.gz and _2.fastq.gz files
+
+output: 
+    "/lustre/scratch125/pam/projects/lg21g/chapters/chapter_1/Resp_microbiome_db/MetaExplore" # output directory to store results
+
+database: 
+    bwa_db: "/lustre/scratch125/pam/projects/lg21g/Programs/Custom_resp_db/251003_ultimate_DB/260122_metamaps_fixed.mmi"  # combined fasta file indexed with BWA
+    type: "contigs" # contigs or complete
+
+

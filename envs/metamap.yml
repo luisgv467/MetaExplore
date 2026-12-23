@@ -1,0 +1,9 @@
+name: metamap
+channels:
+  - conda-forge
+dependencies:
+  - numpy
+  - minimap2
+  - samtools=1.9
+  - pysam
+  - pandas

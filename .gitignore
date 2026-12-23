@@ -1,0 +1,44 @@
+# Snakemake
+.snakemake/
+
+# Conda environments
+.conda/
+conda/
+
+# Test data
+test/
+
+# Sequencing files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Reference databases
+*.fa
+*.fasta
+*.fna
+*.mmi
+*.dmnd
+databases/
+
+# Alignment files
+*.bam
+*.bai
+*.sam
+
+# Results
+results/
+mapping/
+assembly/
+cat/
+logs/
+
+# Temporary files
+*.log
+*.tmp
+__pycache__/
+.DS_Store
+
+# Personal configurations
+config/config.local.yml

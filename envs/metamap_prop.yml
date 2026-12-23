@@ -1,0 +1,12 @@
+name: metamap
+channels:
+  - conda-forge
+dependencies:
+  - numpy
+  - minimap2
+  - samtools>=1.17
+  - pysam
+  - pandas
+  - seqkit=2.9.0
+  - spades=4.1.0
+  - cat=6.0.1

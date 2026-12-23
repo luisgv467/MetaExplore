@@ -1,0 +1,38 @@
+# Snakemake temporary files
+.snakemake/
+
+# Sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Databases
+*.fa
+*.fasta
+*.fna
+*.mmi
+*.dmnd
+databases/
+
+# Alignment files
+*.bam
+*.bai
+*.sam
+
+# Results
+results/
+mapping/
+assembly/
+cat/
+logs/
+test/results/
+
+# Temporary files
+*.log
+*.tmp
+__pycache__/
+.DS_Store
+
+# Personal configuration
+config/config.local.yml
